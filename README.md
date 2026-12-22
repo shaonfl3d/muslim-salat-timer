@@ -14,15 +14,15 @@
 
 | প্রধান ড্যাশবোর্ড | সেটিংস (এলাকা ও মসজিদ) |
 | :---: | :---: |
-| ![Main Dashboard](<img width="483" height="856" alt="image" src="https://github.com/user-attachments/assets/02eb9151-b16b-405c-a9ea-cb3e06779b93" />
-) | ![Settings - Area & Masjid](<img width="483" height="852" alt="image" src="https://github.com/user-attachments/assets/3957143d-b247-45ff-8704-c024efc9f357" />
-) |
+| <img width="483" height="856" alt="image" src="https://github.com/user-attachments/assets/02eb9151-b16b-405c-a9ea-cb3e06779b93" />
+  <img width="483" height="852" alt="image" src="https://github.com/user-attachments/assets/3957143d-b247-45ff-8704-c024efc9f357" />
+|
 
 | সেটিংস (রিমাইন্ডার ও উইজেট) | কম্প্যাক্ট বার / উইজেট |
 | :---: | :---: |
-| ![Settings - Reminders & Widget](<img width="481" height="851" alt="image" src="https://github.com/user-attachments/assets/6c448ceb-655c-4e67-9d05-c9acb9ae638f" />
-) | ![Compact Bar / Widget](<img width="324" height="114" alt="image" src="https://github.com/user-attachments/assets/6703c921-d56b-452b-a5ad-0db4b94b1eb0" />
-) |
+| <img width="481" height="851" alt="image" src="https://github.com/user-attachments/assets/6c448ceb-655c-4e67-9d05-c9acb9ae638f" />
+  <img width="324" height="114" alt="image" src="https://github.com/user-attachments/assets/6703c921-d56b-452b-a5ad-0db4b94b1eb0" />
+|
 
 ---
 
