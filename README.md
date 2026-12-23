@@ -1,6 +1,10 @@
 # Muslim Salat Timer
 
 বাংলাদেশের সময় অনুযায়ী নামাজের সময় ও রিমাইন্ডার অ্যাপ (Windows, Rust)।
+<img width="488" height="809" alt="image" src="https://github.com/user-attachments/assets/c0f6597b-fc2b-4366-b4f0-e3f929c83a56" />
+<img width="481" height="867" alt="image" src="https://github.com/user-attachments/assets/1e6f3824-ec1b-4ce6-a568-42d4cd5a6c75" />
+<img width="487" height="639" alt="image" src="https://github.com/user-attachments/assets/627a56d3-b575-4634-9383-e43afdda7963" />
+
 
 ## ফিচার
 - ৬৪ জেলার ৫ ওয়াক্তের সময়, সম্পূর্ণ অফলাইন
