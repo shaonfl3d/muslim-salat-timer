@@ -1,9 +1,9 @@
 [package]
 name = "muslim-salat-timer"
-version = "1.1.0"
+version = "1.2.0"
 edition = "2021"
 authors = ["Azizul Haque Shaon"]
-license = "MIT"
+license = "GPL-3.0-only"
 description = "Muslim Salat Timer - prayer time reminder for Bangladesh"
 
 [dependencies]
